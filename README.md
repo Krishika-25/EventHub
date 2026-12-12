@@ -3,6 +3,10 @@
 
 A full-stack event booking platform built using the MERN stack. EventHub allows users to discover events, book tickets, and manage their bookings, while administrators can create events and manage booking requests.
 
+## 🌐 Live Demo
+
+**Live Website:** [EventHub](https://eventhub-five-xi.vercel.app/)
+
 ## ✨ Features
 
 ### User
